@@ -25,6 +25,7 @@ This project explores US domestic flight operations for January 2025 to understa
 | :--- | :--- |
 | `US_Flight_Performance_2025.pbix` | Interactive 3-page Power BI dashboard |
 | `usflights_2025_dashboard_report.pdf` | Exported PDF version of the 3-page dashboard |
+| `US Flight Project Walkthrough.pdf` | 9-slide project overview, insights, and future scope deck |
 | `README.md` | Project overview, business questions, and analysis notes |
 | `usflights_2025_EDA.sql` | PostgreSQL script for data checks, delay/cancellation analysis, and validation queries |
 
